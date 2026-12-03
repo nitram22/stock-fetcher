@@ -1,229 +1,229 @@
 {
   "gainers": [
     {
-      "ticker": "HPHA.F",
-      "price": 2.15,
-      "change_percent": 6.965174129353241
-    },
-    {
-      "ticker": "DG.PA",
-      "price": 118.35,
-      "change_percent": 2.8683181225554084
-    },
-    {
-      "ticker": "NVDA",
-      "price": 156.67,
-      "change_percent": 2.700753851196313
+      "ticker": "CVS",
+      "price": 84.2,
+      "change_percent": 3.9506172839506206
     },
     {
       "ticker": "SIE.DE",
-      "price": 259.55,
-      "change_percent": 2.629497825227365
-    },
-    {
-      "ticker": "TSLA",
-      "price": 424.46,
-      "change_percent": 2.5934788388562495
-    },
-    {
-      "ticker": "LHA.F",
-      "price": 8.642,
-      "change_percent": 2.054794520547939
-    },
-    {
-      "ticker": "DIS",
-      "price": 130.98,
-      "change_percent": 1.8586204214946624
-    },
-    {
-      "ticker": "AMZN",
-      "price": 262.48,
-      "change_percent": 1.4454664914586106
-    },
-    {
-      "ticker": "BAS.DE",
-      "price": 51.29,
-      "change_percent": 0.5292042336338613
+      "price": 265.75,
+      "change_percent": 2.3887497591986087
     },
     {
       "ticker": "BUD",
-      "price": 77.67,
-      "change_percent": 0.2711076684740614
+      "price": 78.94,
+      "change_percent": 1.6351229560962997
+    },
+    {
+      "ticker": "LHA.F",
+      "price": 8.754,
+      "change_percent": 1.295996297153438
+    },
+    {
+      "ticker": "KO",
+      "price": 94.58,
+      "change_percent": 0.638433709299845
+    },
+    {
+      "ticker": "DIS",
+      "price": 131.35,
+      "change_percent": 0.2824858757062182
+    },
+    {
+      "ticker": "TSLA",
+      "price": 424.59,
+      "change_percent": 0.03062714979032075
     }
   ],
   "losers": [
     {
-      "ticker": "KO",
-      "price": 93.98,
-      "change_percent": -2.0429435063581343
+      "ticker": "NVDA",
+      "price": 151.72,
+      "change_percent": -3.1595072445267056
     },
     {
-      "ticker": "CVS",
-      "price": 81.0,
-      "change_percent": -1.8776499091459689
+      "ticker": "HPHA.F",
+      "price": 2.11,
+      "change_percent": -1.8604651162790715
     },
     {
       "ticker": "MZX.DE",
-      "price": 13.75,
-      "change_percent": -1.0791366906474844
+      "price": 13.55,
+      "change_percent": -1.4545454545454493
+    },
+    {
+      "ticker": "BAS.DE",
+      "price": 51.19,
+      "change_percent": -0.19496977968415172
+    },
+    {
+      "ticker": "DG.PA",
+      "price": 118.2,
+      "change_percent": -0.1267427122940359
     },
     {
       "ticker": "AAPL",
-      "price": 351.19,
-      "change_percent": -0.793785310734464
+      "price": 350.95,
+      "change_percent": -0.06833907571400355
+    },
+    {
+      "ticker": "AMZN",
+      "price": 262.47,
+      "change_percent": -0.0038098140810693785
     }
   ],
   "biggest_moves": [
     {
-      "ticker": "HPHA.F",
-      "price": 2.15,
-      "change_percent": 6.965174129353241
-    },
-    {
-      "ticker": "DG.PA",
-      "price": 118.35,
-      "change_percent": 2.8683181225554084
+      "ticker": "CVS",
+      "price": 84.2,
+      "change_percent": 3.9506172839506206
     },
     {
       "ticker": "NVDA",
-      "price": 156.67,
-      "change_percent": 2.700753851196313
+      "price": 151.72,
+      "change_percent": -3.1595072445267056
     },
     {
       "ticker": "SIE.DE",
-      "price": 259.55,
-      "change_percent": 2.629497825227365
+      "price": 265.75,
+      "change_percent": 2.3887497591986087
     },
     {
-      "ticker": "TSLA",
-      "price": 424.46,
-      "change_percent": 2.5934788388562495
+      "ticker": "HPHA.F",
+      "price": 2.11,
+      "change_percent": -1.8604651162790715
+    },
+    {
+      "ticker": "BUD",
+      "price": 78.94,
+      "change_percent": 1.6351229560962997
+    },
+    {
+      "ticker": "MZX.DE",
+      "price": 13.55,
+      "change_percent": -1.4545454545454493
     },
     {
       "ticker": "LHA.F",
-      "price": 8.642,
-      "change_percent": 2.054794520547939
+      "price": 8.754,
+      "change_percent": 1.295996297153438
     },
     {
       "ticker": "KO",
-      "price": 93.98,
-      "change_percent": -2.0429435063581343
-    },
-    {
-      "ticker": "CVS",
-      "price": 81.0,
-      "change_percent": -1.8776499091459689
+      "price": 94.58,
+      "change_percent": 0.638433709299845
     },
     {
       "ticker": "DIS",
-      "price": 130.98,
-      "change_percent": 1.8586204214946624
+      "price": 131.35,
+      "change_percent": 0.2824858757062182
     },
     {
-      "ticker": "AMZN",
-      "price": 262.48,
-      "change_percent": 1.4454664914586106
+      "ticker": "BAS.DE",
+      "price": 51.19,
+      "change_percent": -0.19496977968415172
     }
   ],
   "portfolio": [
     {
       "ticker": "AAPL",
       "shares": 1,
-      "price": 351.19,
-      "value": 351.19,
-      "change_percent": -0.793785310734464
+      "price": 350.95,
+      "value": 350.95,
+      "change_percent": -0.06833907571400355
     },
     {
       "ticker": "AMZN",
       "shares": 1,
-      "price": 262.48,
-      "value": 262.48,
-      "change_percent": 1.4454664914586106
+      "price": 262.47,
+      "value": 262.47,
+      "change_percent": -0.0038098140810693785
     },
     {
       "ticker": "BUD",
       "shares": 1,
-      "price": 77.67,
-      "value": 77.67,
-      "change_percent": 0.2711076684740614
+      "price": 78.94,
+      "value": 78.94,
+      "change_percent": 1.6351229560962997
     },
     {
       "ticker": "BAS.DE",
       "shares": 1,
-      "price": 51.29,
-      "value": 51.29,
-      "change_percent": 0.5292042336338613
+      "price": 51.19,
+      "value": 51.19,
+      "change_percent": -0.19496977968415172
     },
     {
       "ticker": "KO",
       "shares": 1,
-      "price": 93.98,
-      "value": 93.98,
-      "change_percent": -2.0429435063581343
+      "price": 94.58,
+      "value": 94.58,
+      "change_percent": 0.638433709299845
     },
     {
       "ticker": "CVS",
       "shares": 1,
-      "price": 81.0,
-      "value": 81.0,
-      "change_percent": -1.8776499091459689
+      "price": 84.2,
+      "value": 84.2,
+      "change_percent": 3.9506172839506206
     },
     {
       "ticker": "DIS",
       "shares": 1,
-      "price": 130.98,
-      "value": 130.98,
-      "change_percent": 1.8586204214946624
+      "price": 131.35,
+      "value": 131.35,
+      "change_percent": 0.2824858757062182
     },
     {
       "ticker": "HPHA.F",
       "shares": 1,
-      "price": 2.15,
-      "value": 2.15,
-      "change_percent": 6.965174129353241
+      "price": 2.11,
+      "value": 2.11,
+      "change_percent": -1.8604651162790715
     },
     {
       "ticker": "LHA.F",
       "shares": 1,
-      "price": 8.642,
-      "value": 8.642,
-      "change_percent": 2.054794520547939
+      "price": 8.754,
+      "value": 8.754,
+      "change_percent": 1.295996297153438
     },
     {
       "ticker": "MZX.DE",
       "shares": 1,
-      "price": 13.75,
-      "value": 13.75,
-      "change_percent": -1.0791366906474844
+      "price": 13.55,
+      "value": 13.55,
+      "change_percent": -1.4545454545454493
     },
     {
       "ticker": "NVDA",
       "shares": 1,
-      "price": 156.67,
-      "value": 156.67,
-      "change_percent": 2.700753851196313
+      "price": 151.72,
+      "value": 151.72,
+      "change_percent": -3.1595072445267056
     },
     {
       "ticker": "SIE.DE",
       "shares": 1,
-      "price": 259.55,
-      "value": 259.55,
-      "change_percent": 2.629497825227365
+      "price": 265.75,
+      "value": 265.75,
+      "change_percent": 2.3887497591986087
     },
     {
       "ticker": "TSLA",
       "shares": 1,
-      "price": 424.46,
-      "value": 424.46,
-      "change_percent": 2.5934788388562495
+      "price": 424.59,
+      "value": 424.59,
+      "change_percent": 0.03062714979032075
     },
     {
       "ticker": "DG.PA",
       "shares": 1,
-      "price": 118.35,
-      "value": 118.35,
-      "change_percent": 2.8683181225554084
+      "price": 118.2,
+      "value": 118.2,
+      "change_percent": -0.1267427122940359
     }
   ],
-  "total_value": 2032.162
+  "total_value": 2038.354
 }
