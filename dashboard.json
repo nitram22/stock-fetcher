@@ -1,7 +1,18 @@
 {
-  "gainers": [],
+  "gainers": [
+    {
+      "ticker": "DG.PA",
+      "price": 116.4,
+      "change_percent": 0.2152389151958674
+    }
+  ],
   "losers": [],
   "biggest_moves": [
+    {
+      "ticker": "DG.PA",
+      "price": 116.4,
+      "change_percent": 0.2152389151958674
+    },
     {
       "ticker": "AAPL",
       "price": 342.43,
@@ -25,11 +36,6 @@
     {
       "ticker": "CVS",
       "price": 79.34,
-      "change_percent": 0.0
-    },
-    {
-      "ticker": "DG.PA",
-      "price": 116.15,
       "change_percent": 0.0
     },
     {
@@ -148,10 +154,10 @@
     {
       "ticker": "DG.PA",
       "shares": 1,
-      "price": 116.15,
-      "value": 116.15,
-      "change_percent": 0.0
+      "price": 116.4,
+      "value": 116.4,
+      "change_percent": 0.2152389151958674
     }
   ],
-  "total_value": 1988.0800000000002
+  "total_value": 1988.3300000000002
 }
