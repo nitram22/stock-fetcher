@@ -1,149 +1,216 @@
 {
-  "gainers": [],
-  "losers": [],
-  "biggest_moves": [
+  "gainers": [
     {
-      "ticker": "AAPL",
-      "price": 345.67,
-      "change_percent": 0.0
-    },
-    {
-      "ticker": "AMZN",
-      "price": 274.21,
-      "change_percent": 0.0
+      "ticker": "HPHA.F",
+      "price": 2.08,
+      "change_percent": 1.4634146341463536
     },
     {
       "ticker": "BAS.DE",
-      "price": 50.15,
-      "change_percent": 0.0
-    },
-    {
-      "ticker": "BUD",
-      "price": 75.47,
-      "change_percent": 0.0
-    },
-    {
-      "ticker": "CVS",
-      "price": 80.43,
-      "change_percent": 0.0
-    },
-    {
-      "ticker": "DG.PA",
-      "price": 116.6,
-      "change_percent": 0.0
-    },
-    {
-      "ticker": "DIS",
-      "price": 136.27,
-      "change_percent": 0.0
-    },
-    {
-      "ticker": "HPHA.F",
-      "price": 2.05,
-      "change_percent": 0.0
+      "price": 50.66,
+      "change_percent": 1.016949152542369
     },
     {
       "ticker": "KO",
-      "price": 94.07,
-      "change_percent": 0.0
+      "price": 94.7027,
+      "change_percent": 0.6725842457744231
+    },
+    {
+      "ticker": "CVS",
+      "price": 80.53,
+      "change_percent": 0.12433171702100498
+    }
+  ],
+  "losers": [
+    {
+      "ticker": "TSLA",
+      "price": 380.681,
+      "change_percent": -3.262604187843057
+    },
+    {
+      "ticker": "NVDA",
+      "price": 138.98,
+      "change_percent": -2.009447930621182
+    },
+    {
+      "ticker": "MZX.DE",
+      "price": 13.35,
+      "change_percent": -0.743494423791819
+    },
+    {
+      "ticker": "AAPL",
+      "price": 343.64,
+      "change_percent": -0.5872653108456127
+    },
+    {
+      "ticker": "DIS",
+      "price": 135.49,
+      "change_percent": -0.5723930432230139
+    },
+    {
+      "ticker": "AMZN",
+      "price": 272.65,
+      "change_percent": -0.5689070420480663
+    },
+    {
+      "ticker": "BUD",
+      "price": 75.12,
+      "change_percent": -0.46376043460977123
     },
     {
       "ticker": "LHA.F",
-      "price": 8.88,
-      "change_percent": 0.0
+      "price": 8.86,
+      "change_percent": -0.2252252252252404
+    },
+    {
+      "ticker": "SIE.DE",
+      "price": 263.3,
+      "change_percent": -0.09485866059571238
+    }
+  ],
+  "biggest_moves": [
+    {
+      "ticker": "TSLA",
+      "price": 380.681,
+      "change_percent": -3.262604187843057
+    },
+    {
+      "ticker": "NVDA",
+      "price": 138.98,
+      "change_percent": -2.009447930621182
+    },
+    {
+      "ticker": "HPHA.F",
+      "price": 2.08,
+      "change_percent": 1.4634146341463536
+    },
+    {
+      "ticker": "BAS.DE",
+      "price": 50.66,
+      "change_percent": 1.016949152542369
+    },
+    {
+      "ticker": "MZX.DE",
+      "price": 13.35,
+      "change_percent": -0.743494423791819
+    },
+    {
+      "ticker": "KO",
+      "price": 94.7027,
+      "change_percent": 0.6725842457744231
+    },
+    {
+      "ticker": "AAPL",
+      "price": 343.64,
+      "change_percent": -0.5872653108456127
+    },
+    {
+      "ticker": "DIS",
+      "price": 135.49,
+      "change_percent": -0.5723930432230139
+    },
+    {
+      "ticker": "AMZN",
+      "price": 272.65,
+      "change_percent": -0.5689070420480663
+    },
+    {
+      "ticker": "BUD",
+      "price": 75.12,
+      "change_percent": -0.46376043460977123
     }
   ],
   "portfolio": [
     {
       "ticker": "AAPL",
       "shares": 1,
-      "price": 345.67,
-      "value": 345.67,
-      "change_percent": 0.0
+      "price": 343.64,
+      "value": 343.64,
+      "change_percent": -0.5872653108456127
     },
     {
       "ticker": "AMZN",
       "shares": 1,
-      "price": 274.21,
-      "value": 274.21,
-      "change_percent": 0.0
+      "price": 272.65,
+      "value": 272.65,
+      "change_percent": -0.5689070420480663
     },
     {
       "ticker": "BUD",
       "shares": 1,
-      "price": 75.47,
-      "value": 75.47,
-      "change_percent": 0.0
+      "price": 75.12,
+      "value": 75.12,
+      "change_percent": -0.46376043460977123
     },
     {
       "ticker": "BAS.DE",
       "shares": 1,
-      "price": 50.15,
-      "value": 50.15,
-      "change_percent": 0.0
+      "price": 50.66,
+      "value": 50.66,
+      "change_percent": 1.016949152542369
     },
     {
       "ticker": "KO",
       "shares": 1,
-      "price": 94.07,
-      "value": 94.07,
-      "change_percent": 0.0
+      "price": 94.7027,
+      "value": 94.7027,
+      "change_percent": 0.6725842457744231
     },
     {
       "ticker": "CVS",
       "shares": 1,
-      "price": 80.43,
-      "value": 80.43,
-      "change_percent": 0.0
+      "price": 80.53,
+      "value": 80.53,
+      "change_percent": 0.12433171702100498
     },
     {
       "ticker": "DIS",
       "shares": 1,
-      "price": 136.27,
-      "value": 136.27,
-      "change_percent": 0.0
+      "price": 135.49,
+      "value": 135.49,
+      "change_percent": -0.5723930432230139
     },
     {
       "ticker": "HPHA.F",
       "shares": 1,
-      "price": 2.05,
-      "value": 2.05,
-      "change_percent": 0.0
+      "price": 2.08,
+      "value": 2.08,
+      "change_percent": 1.4634146341463536
     },
     {
       "ticker": "LHA.F",
       "shares": 1,
-      "price": 8.88,
-      "value": 8.88,
-      "change_percent": 0.0
+      "price": 8.86,
+      "value": 8.86,
+      "change_percent": -0.2252252252252404
     },
     {
       "ticker": "MZX.DE",
       "shares": 1,
-      "price": 13.45,
-      "value": 13.45,
-      "change_percent": 0.0
+      "price": 13.35,
+      "value": 13.35,
+      "change_percent": -0.743494423791819
     },
     {
       "ticker": "NVDA",
       "shares": 1,
-      "price": 141.83,
-      "value": 141.83,
-      "change_percent": 0.0
+      "price": 138.98,
+      "value": 138.98,
+      "change_percent": -2.009447930621182
     },
     {
       "ticker": "SIE.DE",
       "shares": 1,
-      "price": 263.55,
-      "value": 263.55,
-      "change_percent": 0.0
+      "price": 263.3,
+      "value": 263.3,
+      "change_percent": -0.09485866059571238
     },
     {
       "ticker": "TSLA",
       "shares": 1,
-      "price": 393.52,
-      "value": 393.52,
-      "change_percent": 0.0
+      "price": 380.681,
+      "value": 380.681,
+      "change_percent": -3.262604187843057
     },
     {
       "ticker": "DG.PA",
@@ -153,5 +220,5 @@
       "change_percent": 0.0
     }
   ],
-  "total_value": 1996.1499999999999
+  "total_value": 1976.6436999999996
 }
