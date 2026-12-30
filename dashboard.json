@@ -1,7 +1,58 @@
 {
-  "gainers": [],
+  "gainers": [
+    {
+      "ticker": "LHA.F",
+      "price": 8.998,
+      "change_percent": 1.8334087822544027
+    },
+    {
+      "ticker": "MZX.DE",
+      "price": 13.3,
+      "change_percent": 0.3773584905660431
+    },
+    {
+      "ticker": "SIE.DE",
+      "price": 265.3,
+      "change_percent": 0.2835002835002835
+    },
+    {
+      "ticker": "BAS.DE",
+      "price": 50.75,
+      "change_percent": 0.21721958925750282
+    },
+    {
+      "ticker": "DG.PA",
+      "price": 116.4,
+      "change_percent": 0.2152389151958674
+    }
+  ],
   "losers": [],
   "biggest_moves": [
+    {
+      "ticker": "LHA.F",
+      "price": 8.998,
+      "change_percent": 1.8334087822544027
+    },
+    {
+      "ticker": "MZX.DE",
+      "price": 13.3,
+      "change_percent": 0.3773584905660431
+    },
+    {
+      "ticker": "SIE.DE",
+      "price": 265.3,
+      "change_percent": 0.2835002835002835
+    },
+    {
+      "ticker": "BAS.DE",
+      "price": 50.75,
+      "change_percent": 0.21721958925750282
+    },
+    {
+      "ticker": "DG.PA",
+      "price": 116.4,
+      "change_percent": 0.2152389151958674
+    },
     {
       "ticker": "AAPL",
       "price": 343.4,
@@ -10,11 +61,6 @@
     {
       "ticker": "AMZN",
       "price": 273.99,
-      "change_percent": 0.0
-    },
-    {
-      "ticker": "BAS.DE",
-      "price": 50.64,
       "change_percent": 0.0
     },
     {
@@ -28,28 +74,8 @@
       "change_percent": 0.0
     },
     {
-      "ticker": "DG.PA",
-      "price": 116.15,
-      "change_percent": 0.0
-    },
-    {
       "ticker": "DIS",
       "price": 135.5,
-      "change_percent": 0.0
-    },
-    {
-      "ticker": "HPHA.F",
-      "price": 2.01,
-      "change_percent": 0.0
-    },
-    {
-      "ticker": "KO",
-      "price": 94.7,
-      "change_percent": 0.0
-    },
-    {
-      "ticker": "LHA.F",
-      "price": 8.836,
       "change_percent": 0.0
     }
   ],
@@ -78,9 +104,9 @@
     {
       "ticker": "BAS.DE",
       "shares": 1,
-      "price": 50.64,
-      "value": 50.64,
-      "change_percent": 0.0
+      "price": 50.75,
+      "value": 50.75,
+      "change_percent": 0.21721958925750282
     },
     {
       "ticker": "KO",
@@ -113,16 +139,16 @@
     {
       "ticker": "LHA.F",
       "shares": 1,
-      "price": 8.836,
-      "value": 8.836,
-      "change_percent": 0.0
+      "price": 8.998,
+      "value": 8.998,
+      "change_percent": 1.8334087822544027
     },
     {
       "ticker": "MZX.DE",
       "shares": 1,
-      "price": 13.25,
-      "value": 13.25,
-      "change_percent": 0.0
+      "price": 13.3,
+      "value": 13.3,
+      "change_percent": 0.3773584905660431
     },
     {
       "ticker": "NVDA",
@@ -134,9 +160,9 @@
     {
       "ticker": "SIE.DE",
       "shares": 1,
-      "price": 264.55,
-      "value": 264.55,
-      "change_percent": 0.0
+      "price": 265.3,
+      "value": 265.3,
+      "change_percent": 0.2835002835002835
     },
     {
       "ticker": "TSLA",
@@ -148,10 +174,10 @@
     {
       "ticker": "DG.PA",
       "shares": 1,
-      "price": 116.15,
-      "value": 116.15,
-      "change_percent": 0.0
+      "price": 116.4,
+      "value": 116.4,
+      "change_percent": 0.2152389151958674
     }
   ],
-  "total_value": 1981.946
+  "total_value": 1983.268
 }
